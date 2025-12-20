@@ -22,7 +22,7 @@ function App() {
   async function reviewCode() {
     // Send POST request to backend API with code snippet
     const response = await axios.post(
-      "https://aicodereviewer-4519.onrender.com//ai/get-review",
+      "https://aicodereviewer-4519.onrender.com/ai/get-review",
       {
         code,
       }
