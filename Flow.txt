@@ -1,0 +1,28 @@
+🧑‍💻 User writes code in Editor
+          │
+          ▼
+🖱️ Click "Review" button
+          │
+          ▼
+📤 POST /api/get-review
+          │
+          ▼
+🌐 Express Router (ai.routes.js)
+          │
+          ▼
+🧩 Controller (ai.controller.js)
+          │
+          ▼
+🧠 AI Service (ai.service.js)
+          │
+          ▼
+🤖 Gemini API → Generates review text
+          │
+          ▼
+📨 Response sent back to Controller
+          │
+          ▼
+📩 Controller sends review to Frontend
+          │
+          ▼
+🖥️ React shows formatted Markdown review
